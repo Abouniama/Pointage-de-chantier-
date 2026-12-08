@@ -1,12 +1,12 @@
 SAMGO Chantier – version CHEF DE CHANTIER (hors ligne)
 =======================================================
-Version simplifiée de SAMGO BTP pour le chef de chantier de chaque projet :
+Version simplifiée de SAMGO Pro pour le chef de chantier de chaque projet :
   - Main-d'œuvre : personnel, pointage, import Excel de la pointeuse, paie, planning des
     équipes, congés et absences
   - Achats et stock : matériaux, entrées / sorties / transferts / inventaires,
     fournisseurs, commandes et réceptions
   - Paie Chantier
-  - Envoyer / recevoir : échange de fichiers avec le bureau (SAMGO BTP complet)
+  - Envoyer / recevoir : échange de fichiers avec le bureau (SAMGO Pro)
 Les finances (budget, factures, dépenses, trésorerie…) ne sont pas dans cette version.
 
 CONTENU DU DOSSIER (tout envoyer sur GitHub, sans rien oublier) :
@@ -25,7 +25,7 @@ NE PAS mettre ces fichiers dans le dépôt samgo-btp : ils remplaceraient la ver
 Les deux versions gardent leurs données séparément, même sur le même téléphone.
 
 DÉMARRER UN CHANTIER
-  Au bureau (SAMGO BTP complet) : Administration > Échanges chantiers > cocher le chantier >
+  Au bureau (SAMGO Pro) : Administration > Échanges chantiers > cocher le chantier >
   Excel. Envoyer le fichier au chef (WhatsApp, e-mail, clé USB).
   Sur le téléphone du chef : SAMGO Chantier > Envoyer / recevoir > Choisir le fichier >
   vérifier le tableau de contrôle > Importer.
@@ -34,7 +34,7 @@ DÉMARRER UN CHANTIER
 
 ENVOYER AU BUREAU (conseillé chaque semaine, ou après chaque paie)
   SAMGO Chantier > Envoyer / recevoir > Excel (ou JSON, ou CSV) > envoyer le fichier au bureau.
-  Au bureau : SAMGO BTP > Échanges chantiers > Recevoir un envoi > Importer.
+  Au bureau : SAMGO Pro > Échanges chantiers > Recevoir un envoi > Importer.
 
 LES FORMATS
   - Excel (.xlsx) : conseillé. Feuilles lisibles (personnel, paies, mouvements, commandes,
@@ -62,3 +62,15 @@ MODE D'EMPLOI
   En PDF : aide/mode-emploi-samgo-chantier.pdf. Le dossier aide/ doit être envoyé sur GitHub.
   L'accueil affiche le chef de projet et le chef de chantier (photo, Appeler, WhatsApp,
   E-mail, Plan), renseignés par le bureau.
+
+NOMS ET ICÔNES (décembre 2026)
+  - SAMGO Pro : version bureau. Icône : logo SAMGO + petit ordinateur.
+  - SAMGO Chantier : version du chef de chantier. Icône : logo SAMGO + casque de chantier.
+  - Installation : PC Windows / Mac (Chrome ou Edge : icône « Installer » dans la barre
+    d'adresse ; Safari sur Mac : Fichier > Ajouter au Dock), Android (Chrome : ⋮ > Installer
+    l'application), iPhone / iPad (Safari : Partager > Sur l'écran d'accueil).
+  - Une application déjà installée prend le nouveau nom et la nouvelle icône
+    automatiquement sur Android et sur ordinateur (parfois après confirmation).
+    Sur iPhone / iPad : supprimer l'icône puis l'ajouter de nouveau (les données restent).
+  - Les adresses ne changent pas : abouniama.github.io/samgo-btp et
+    abouniama.github.io/samgo-chantier.

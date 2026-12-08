@@ -1,0 +1,64 @@
+SAMGO Chantier – version CHEF DE CHANTIER (hors ligne)
+=======================================================
+Version simplifiée de SAMGO BTP pour le chef de chantier de chaque projet :
+  - Main-d'œuvre : personnel, pointage, import Excel de la pointeuse, paie, planning des
+    équipes, congés et absences
+  - Achats et stock : matériaux, entrées / sorties / transferts / inventaires,
+    fournisseurs, commandes et réceptions
+  - Paie Chantier
+  - Envoyer / recevoir : échange de fichiers avec le bureau (SAMGO BTP complet)
+Les finances (budget, factures, dépenses, trésorerie…) ne sont pas dans cette version.
+
+CONTENU DU DOSSIER (tout envoyer sur GitHub, sans rien oublier) :
+  index.html  mode.js  local.js  sw.js  manifest.json  fonts.css  LISEZ-MOI.txt
+  dossiers : lib/  fonts/  icons/  aide/
+  mode.js est le fichier qui fait de cette copie la version « chef de chantier ».
+
+MISE EN LIGNE (une seule fois) – dans un DÉPÔT GITHUB SÉPARÉ :
+1. Sur github.com : New repository > nom : samgo-chantier > Public > Create.
+2. Add file > Upload files : glisser TOUT le contenu de ce dossier > Commit changes.
+3. Settings > Pages > Branch : main / (root) > Save. Attendre 1 à 2 minutes.
+4. Adresse à donner aux chefs de chantier : https://abouniama.github.io/samgo-chantier/
+5. Sur le téléphone du chef : ouvrir l'adresse dans Chrome > menu ⋮ > « Ajouter à l'écran
+   d'accueil » (ou « Installer l'application »).
+NE PAS mettre ces fichiers dans le dépôt samgo-btp : ils remplaceraient la version complète.
+Les deux versions gardent leurs données séparément, même sur le même téléphone.
+
+DÉMARRER UN CHANTIER
+  Au bureau (SAMGO BTP complet) : Administration > Échanges chantiers > cocher le chantier >
+  Excel. Envoyer le fichier au chef (WhatsApp, e-mail, clé USB).
+  Sur le téléphone du chef : SAMGO Chantier > Envoyer / recevoir > Choisir le fichier >
+  vérifier le tableau de contrôle > Importer.
+  (Le chef peut aussi créer le chantier lui-même : il doit alors utiliser exactement le même
+  code chantier qu'au bureau.)
+
+ENVOYER AU BUREAU (conseillé chaque semaine, ou après chaque paie)
+  SAMGO Chantier > Envoyer / recevoir > Excel (ou JSON, ou CSV) > envoyer le fichier au bureau.
+  Au bureau : SAMGO BTP > Échanges chantiers > Recevoir un envoi > Importer.
+
+LES FORMATS
+  - Excel (.xlsx) : conseillé. Feuilles lisibles (personnel, paies, mouvements, commandes,
+    matériaux) + une feuille cachée « _SAMGO_PAQUET » qui contient les données à importer.
+    Ne pas modifier ni supprimer cette feuille.
+  - JSON (.json) et CSV (.csv) : mêmes données, mêmes possibilités d'import.
+  - Les trois formats contiennent aussi les fichiers joints (photos, bons de livraison).
+  - Les PDF produits par l'application servent à imprimer ou à lire : ils ne se réimportent pas.
+
+CE QUI SE PASSE À L'IMPORT
+  - Rien n'est écrit avant d'avoir appuyé sur « Importer » ; une copie de sécurité est faite
+    juste avant.
+  - Un salarié déjà connu (même matricule ou même CIN), un matériau (même code) ou un
+    fournisseur (même nom ou ICE) est rapproché de sa fiche : pas de doublon.
+  - Si une même fiche a été modifiée des deux côtés, la modification la plus récente est gardée.
+  - Les suppressions faites d'un côté sont appliquées de l'autre.
+  - Une paie déjà présente pour la même période sur le même chantier n'est pas importée deux fois.
+  - Importer deux fois le même fichier ne crée rien en double.
+
+SAUVEGARDE : menu Sauvegarde, comme dans la version complète. Comptes et codes d'accès :
+menu Comptes et accès.
+
+MODE D'EMPLOI
+  Dans l'application : menu Applications > « Aide et documentation » (guide illustré).
+  En PDF : aide/mode-emploi-samgo-chantier.pdf. Le dossier aide/ doit être envoyé sur GitHub.
+  L'accueil affiche le chef de projet et le chef de chantier (photo, Appeler, WhatsApp,
+  E-mail, Plan), renseignés par le bureau.

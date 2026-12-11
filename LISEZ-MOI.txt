@@ -85,3 +85,16 @@ DOSSIER DE SAUVEGARDE ET REMISE À ZÉRO (décembre 2026)
   - Changer de destination : Administration > Sauvegarde > « Destination des sauvegardes ».
   - Menu Administration : « Sauvegarder maintenant » et « Réinitialiser tout » (efface toutes
     les données de cet appareil après confirmation EFFACER ; faire une sauvegarde avant).
+
+SYNCHRONISATION GOOGLE DRIVE / ONEDRIVE (décembre 2026)
+  - Administration > Synchronisation Drive / OneDrive : même mot de passe sur tous les appareils
+    (fichiers chiffrés AES-256), un nom par appareil.
+  - PC / Mac (Chrome, Edge) : choisir un dossier dans Google Drive ou OneDrive : automatique
+    toutes les 3 minutes. Téléphone : « Envoyer » (vers Drive) et « Recevoir » (depuis Drive).
+  - La modification la plus récente gagne ; les suppressions sont transmises. Entre SAMGO Pro et
+    SAMGO Chantier, seules les données de chantier circulent.
+
+MODE D'EMPLOI VERSION ORDINATEUR (décembre 2026)
+  - aide/ : PDF « -PC » au format paysage avec captures d'écran d'ordinateur (dossier aide/img-pc).
+  - Dans l'application (menu Aide), les captures d'ordinateur s'affichent sur grand écran, et un
+    bouton « Version ordinateur (PDF) » télécharge ce guide.
